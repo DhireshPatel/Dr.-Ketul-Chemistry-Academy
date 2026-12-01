@@ -49,7 +49,7 @@ export default async function LiveClassesPage() {
         <div className="container">
           <span className="eyebrow eyebrow-light">Live Classes</span>
           <h1>How our live online classes work</h1>
-          <p>Interactive Chemistry classes on Zoom, with timings shown in Dubai/UAE and India time.</p>
+          <p>Interactive live Chemistry classes designed to make learning simple, concept-focused, and engaging for every student.</p>
         </div>
       </section>
 
@@ -75,7 +75,7 @@ export default async function LiveClassesPage() {
           <SectionHeading
             eyebrow="Class schedule"
             title="Current batches"
-            subtitle="Times are shown for both Dubai/UAE and India. Students in other countries can ask us to convert the time."
+            subtitle="Explore our current Chemistry batches, class schedules, and learning options. Find the right batch to begin your learning journey."
           />
           {batches.length === 0 ? (
             <div className="empty-state">

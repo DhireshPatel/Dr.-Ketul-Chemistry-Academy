@@ -188,7 +188,7 @@ export default function EnquiryForm({ courses = [], defaultCourseSlug = '' }) {
             type="tel"
             inputMode="tel"
             autoComplete="tel"
-            placeholder="+971 50 123 4567"
+            placeholder="Enter Your Contact Number"
             maxLength={30}
             {...fieldProps('whatsapp')}
           />
